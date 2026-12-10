@@ -59,8 +59,6 @@ Each investigation includes the test procedure, detection details, event analysi
 
 ![PowerShell Alert](Screenshots/05-powershell-alert.png)
 
-![PowerShell Event Details](Screenshots/05-powershell-event-details.png)
-
 ## Technologies Used
 
 Wazuh, Docker, Docker Compose, Ubuntu, WSL2, Windows 11, Windows Event Logs, SIEM, SOC Monitoring.
