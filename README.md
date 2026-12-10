@@ -30,6 +30,7 @@ This lab uses Wazuh to collect and analyze Windows security events through a cen
 | 02 | [Windows Successful Login](Investigations/02-Windows-Successful-Login.md) | 4624 | 60118 | Level 3 |
 | 03 | [Windows File Integrity Monitoring](Investigations/03-Windows-File-Integrity-Monitoring.md) | File Monitoring | 550, 553 | Level 7 |
 | 04 | [Windows Account Monitoring](Investigations/04-Windows-Account-Monitoring.md) | Detected account creation (4720), modification (4738), and deletion (4726) |
+| 05 | Windows PowerShell Activity Monitoring | Event ID 4104 | PowerShell Script Block Logging |
 
 Each investigation includes the test procedure, detection details, event analysis, findings, and supporting screenshots.
 ## Screenshots
@@ -53,6 +54,13 @@ Each investigation includes the test procedure, detection details, event analysi
 ![Account Creation Alert](Screenshots/04-account-creation-alert.png)
 
 ![Account Deletion Alert](Screenshots/04-account-deletion.png)
+
+### Windows PowerShell Activity Monitoring
+
+![PowerShell Alert](Screenshots/05-powershell-alert.png)
+
+![PowerShell Event Details](Screenshots/05-powershell-event-details.png)
+
 ## Technologies Used
 
 Wazuh, Docker, Docker Compose, Ubuntu, WSL2, Windows 11, Windows Event Logs, SIEM, SOC Monitoring.
