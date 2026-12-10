@@ -30,6 +30,15 @@ This lab uses Wazuh to collect and analyze Windows security events through a cen
 | 02 | [Windows Successful Login](Investigations/02-Windows-Successful-Login.md) | 4624 | 60118 | Level 3 |
 
 Each investigation includes the test procedure, detection details, event analysis, findings, and supporting screenshots.
+## Screenshots
+
+### Failed Login Detection
+
+![Wazuh failed login alert](Screenshots/01-failed-login-details.webp)
+
+### Successful Login Detection
+
+![Wazuh successful login alert](Screenshots/02-successful-login-wazuh-alert.png)
 
 ## Technologies Used
 
