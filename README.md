@@ -41,6 +41,14 @@ Each investigation includes the test procedure, detection details, event analysi
 
 ![Wazuh successful login alert](Screenshots/02-successful-login-wazuh-alert.png)
 
+### File Integrity Monitoring
+
+![FIM metadata change](Screenshots/03-fim-metadata-change.png)
+
+![FIM content modification](Screenshots/03-fim-content-modification.png)
+
+![FIM file deletion](Screenshots/03-fim-file-deletion.png)
+
 ## Technologies Used
 
 Wazuh, Docker, Docker Compose, Ubuntu, WSL2, Windows 11, Windows Event Logs, SIEM, SOC Monitoring.
