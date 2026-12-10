@@ -81,3 +81,13 @@ Verified the complete detection pipeline:
 Successfully demonstrated Windows failed-login monitoring and alert investigation using Wazuh SIEM in a controlled home lab environment.
 
 **Exercise Classification:** Controlled lab simulation, not a real-world attack.
+
+## 9. Evidence
+
+### Wazuh Failed Login Alert
+
+![Wazuh failed login alert details](../01-failed-login-details.png.webp)
+
+### Windows Security Event ID 4625
+
+![Windows failed login event](../02-failed-login-event-id.png.png)
