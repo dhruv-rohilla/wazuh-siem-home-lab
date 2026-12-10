@@ -80,8 +80,8 @@ Successfully validated successful Windows authentication monitoring and Wazuh al
 
 ### Wazuh Successful Login Alert
 
-![Wazuh successful login alert details](../1.png)
+![Wazuh successful login alert](../02-successful-login-wazuh-alert.png)
 
 ### Windows Security Event ID 4624
 
-![Windows successful login event](../2.png)
+![Windows successful login event](../02-successful-login-event-4624.png)
