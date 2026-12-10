@@ -1,2 +1,44 @@
-# wazuh-siem-home-lab
-Hands-on SIEM deployment, Windows security monitoring and SOC investigations using Wazuh.
+# Wazuh SIEM Home Lab — Windows Security Monitoring & SOC Investigations
+
+A hands-on cybersecurity project focused on deploying Wazuh SIEM, monitoring a Windows endpoint, detecting security events, and performing basic SOC investigations.
+
+## Project Overview
+
+This lab uses Wazuh to collect and analyze Windows security events through a centralized SIEM environment. It demonstrates endpoint onboarding, authentication monitoring, rule-based alert detection, and investigation of security events.
+
+## Lab Architecture
+
+- **SIEM:** Wazuh 4.14.11
+- **Deployment:** Docker and Docker Compose
+- **Host environment:** Ubuntu 24.04 on WSL2
+- **Monitored endpoint:** Windows 11
+- **Endpoint agent:** Wazuh Agent 4.14.11
+
+## Implemented Features
+
+- Deployed a single-node Wazuh environment.
+- Enrolled and monitored a Windows 11 endpoint.
+- Collected Windows Security Event Logs.
+- Validated successful and failed authentication monitoring.
+- Investigated Wazuh alerts and analyzed Windows authentication event fields.
+
+## SOC Investigations
+
+| # | Investigation | Windows Event ID | Wazuh Rule |
+|---|---|---|---|
+| 01 | Failed Login Detection | 4625 | 60122 |
+| 02 | Successful Login Detection | 4624 | 60118 |
+
+Detailed investigation reports and screenshots will be added as the lab progresses.
+
+## Technologies Used
+
+Wazuh, Docker, Docker Compose, Ubuntu, WSL2, Windows 11, Windows Event Logs, SIEM, SOC Monitoring.
+
+## Project Status
+
+**Ongoing** — Additional detection and investigation exercises are being developed.
+
+---
+
+*This is a personal home lab. Authentication events were generated through controlled testing in a local environment.*
