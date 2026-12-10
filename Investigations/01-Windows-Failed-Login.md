@@ -86,8 +86,8 @@ Successfully demonstrated Windows failed-login monitoring and alert investigatio
 
 ### Wazuh Failed Login Alert
 
-![Wazuh failed login alert details](../01-failed-login-details.webp)
+![Wazuh failed login alert details](../Screenshots/01-failed-login-details.webp)
 
 ### Windows Security Event ID 4625
 
-![Windows failed login event](../01-failed-login-event-id.png)
+![Windows failed login event](../Screenshots/01-failed-login-event-id.png)
