@@ -43,10 +43,6 @@ Each investigation includes the test procedure, detection details, event analysi
 
 ### File Integrity Monitoring
 
-![FIM metadata change](Screenshots/03-fim-metadata-change.png)
-
-![FIM content modification](Screenshots/03-fim-content-modification.png)
-
 ![FIM file deletion](Screenshots/03-fim-file-deletion.png)
 
 ## Technologies Used
