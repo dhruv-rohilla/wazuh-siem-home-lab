@@ -75,3 +75,13 @@ A successful login alone does not establish malicious activity.
 Successfully validated successful Windows authentication monitoring and Wazuh alert generation in a controlled home lab environment.
 
 **Exercise Classification:** Controlled lab simulation, not a real-world attack.
+
+## 9. Evidence
+
+### Wazuh Successful Login Alert
+
+![Wazuh successful login alert details](../1.png)
+
+### Windows Security Event ID 4624
+
+![Windows successful login event](../2.png)
