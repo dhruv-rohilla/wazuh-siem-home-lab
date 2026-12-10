@@ -28,6 +28,7 @@ This lab uses Wazuh to collect and analyze Windows security events through a cen
 |---|---|---|---|---|
 | 01 | [Windows Failed Login](Investigations/01-Windows-Failed-Login.md) | 4625 | 60122 | Level 5 |
 | 02 | [Windows Successful Login](Investigations/02-Windows-Successful-Login.md) | 4624 | 60118 | Level 3 |
+| 03 | [Windows File Integrity Monitoring](Investigations/03-Windows-File-Integrity-Monitoring.md) | File Monitoring | 550, 553 | Level 7 |
 
 Each investigation includes the test procedure, detection details, event analysis, findings, and supporting screenshots.
 ## Screenshots
