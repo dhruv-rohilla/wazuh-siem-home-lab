@@ -50,10 +50,9 @@ Each investigation includes the test procedure, detection details, event analysi
 
 ![Account Modification Detection](Screenshots/04-account-modification.png)
 
-![Account Creation Detection](Screenshots/04-account-creation.png)
+![Account Creation Alert](Screenshots/04-account-creation-alert.png)
 
-![Account Deletion Detection](Screenshots/04-account-deletion.png)
-
+![Account Deletion Alert](Screenshots/04-account-deletion.png)
 ## Technologies Used
 
 Wazuh, Docker, Docker Compose, Ubuntu, WSL2, Windows 11, Windows Event Logs, SIEM, SOC Monitoring.
