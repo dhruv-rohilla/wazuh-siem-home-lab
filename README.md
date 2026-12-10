@@ -24,12 +24,12 @@ This lab uses Wazuh to collect and analyze Windows security events through a cen
 
 ## SOC Investigations
 
-| # | Investigation | Windows Event ID | Wazuh Rule |
-|---|---|---|---|
-| 01 | Failed Login Detection | 4625 | 60122 |
-| 02 | Successful Login Detection | 4624 | 60118 |
+| # | Investigation | Windows Event ID | Wazuh Rule ID | Severity |
+|---|---|---|---|---|
+| 01 | [Windows Failed Login](Investigations/01-Windows-Failed-Login.md) | 4625 | 60122 | Level 5 |
+| 02 | [Windows Successful Login](Investigations/02-Windows-Successful-Login.md) | 4624 | 60118 | Level 3 |
 
-Detailed investigation reports and screenshots will be added as the lab progresses.
+Each investigation includes the test procedure, detection details, event analysis, findings, and supporting screenshots.
 
 ## Technologies Used
 
